@@ -2,8 +2,14 @@ function calculo(val1, val2) {
   valor_compra = parseInt(val1);
   valor_entrada = val2;
 
-  var taxas = [5.06, 5.18, 5.88, 6.58, 7.27, 8.45, 8.62, 9.29, 9.96, 10.61, 11.26, 11.91, 12.55, 13.18, 14.30, 14.42, 15.04, 16.15];
-  let taxa_debito = 1.59;
+  var taxas = [
+  4.74, 5.86, 6.52, 7.17, 7.82,
+  8.16, 9.38, 10.01, 10.63, 10.94,
+  11.85, 12.16, 13.12, 13.71, 14.31,
+  14.89, 15.47, 16.05, 16.63, 17.19,
+  17.75
+];
+  let taxa_debito = 2.30;
   var valor_parcelas = [];
   var valor_total = [];
 
